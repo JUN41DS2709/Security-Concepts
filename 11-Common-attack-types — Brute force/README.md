@@ -75,7 +75,7 @@ The larger the password's **length and character set**, the more possibilities a
 
 Solved a TryHackMe room named **HYDRA** and documented it here:
 
-**REPO LINK:**
+**REPO LINK** : https://github.com/JUN41DS2709/Tryhackme-writeups/tree/main/Modules%20and%20learning%20path/HYDRA 
 
 ---
 
