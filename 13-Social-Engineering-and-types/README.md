@@ -86,3 +86,43 @@ Examples:
 - Business Email Compromise : A sophisticated attack involving compromised or impersonated business email identities.
 
 Common objectives include fraudulent payments, sensitive document disclosure and unauthorized business transactions.
+
+
+---
+
+## QUICK REVISION – SOCIAL ENGINEERING
+
+### 1. How Social Engineering Works
+
+**Manipulation → Human Psychology → Victim's Action → Attacker's Goal**
+
+- **Manipulation:** Attacker deceives or influences the victim.
+- **Human Psychology:** Exploits fear, urgency, greed, trust, curiosity, authority, etc.
+- **Victim's Action:** Victim clicks a link, shares information, transfers money, or grants access.
+- **Attacker's Goal:** Unauthorized access, sensitive information disclosure, or financial fraud.
+
+### 2. Major Types of Social Engineering
+
+Remember: **P V S P Q B**
+
+| Technique | Key Point to Remember |
+|---|---|
+| Phishing | Fake emails |
+| Vishing | Fake voice calls |
+| Smishing | Fake SMS messages |
+| Pretexting | Fake identity or story |
+| Quid Pro Quo | Something in exchange for information or access |
+| Baiting | Something attractive to lure the victim |
+
+**Memory Trick:**
+
+- Phishing → Email
+- Vishing → Voice
+- Smishing → SMS
+- Pretexting → Pretending
+- Quid Pro Quo → Exchange
+- Baiting → Temptation
+
+### 3. One-Line Concept to Remember
+
+**Social Engineering = Exploiting Human Psychology to Manipulate Human Behaviour and Achieve an Attacker's Goal.**
