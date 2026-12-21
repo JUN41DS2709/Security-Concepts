@@ -9,6 +9,7 @@
 The **CIA Triad** stands for **Confidentiality, Integrity, and Availability**.
 
 It is one of the most fundamental concepts in cybersecurity and serves as a foundational security model upon which security policies, controls, and defensive mechanisms are built.
+It is the backbone of INFORMATION SECURITY
 
 Think of the CIA Triad as the three primary goals of information security:
 
